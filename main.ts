@@ -27,8 +27,8 @@ import { BPS, runBars, type BarsState, type OrderInput } from './vendor/makefun-
 const MAX_SLIPPAGE_BPS = 10_000;
 
 // --- tunables (all causal constants) ---
-const ANCHORS: Record<string, number> = { NVDAX: 0.3, TSLAX: 0.3 };
-const HARVEST_BAND = 0.12; // rebalance when a sleeve deviates 12% from its target share
+const ANCHORS: Record<string, number> = { NVDAX: 0.4, TSLAX: 0.4 };
+const HARVEST_BAND = 0.05; // rebalance when a sleeve deviates 5% from its target share
 const HARVEST_EVERY = 5; // check every 5 bars
 const FILLER_SYMBOL = 'QQQX'; // deepest pool => least impact per dollar
 const FILLER_USDC = 5n; // $5 per filler leg
